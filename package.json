@@ -4,7 +4,7 @@
   "title": "T.LY URL Shortener",
   "description": "Create short T.LY links without leaving Raycast.",
   "icon": "extension-icon.png",
-  "author": "timleland",
+  "author": "TLY",
   "license": "MIT",
   "categories": [
     "Productivity",
