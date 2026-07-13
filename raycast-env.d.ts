@@ -26,7 +26,14 @@ declare namespace Preferences {
 
 declare namespace Arguments {
   /** Arguments passed to the `shorten-url` command */
-  export type ShortenUrl = {}
+  export type ShortenUrl = {
+  /** https://example.com/article */
+  "longUrl": string,
+  /** Optional short domain */
+  "domain": string,
+  /** Optional description */
+  "description": string
+}
   /** Arguments passed to the `shorten-clipboard` command */
   export type ShortenClipboard = {}
 }
